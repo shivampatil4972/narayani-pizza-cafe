@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en-IN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/icons/apple-touch-icon.png" />
+    <link rel="manifest" href="/manifest.webmanifest" />
+    <meta name="theme-color" content="#B8202D" />
+
+    <title>Narayani Pizza House &amp; Cafe | Mangalwedha, Solapur</title>
+    <meta
+      name="description"
+      content="Discover pizzas, burgers, sandwiches, fries and cafe beverages at Narayani Pizza House & Cafe, Old Water Tank, Shivaji Nagar, Mangalwedha, Solapur, Maharashtra – 413305."
+    />
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Narayani Pizza House & Cafe" />
+    <meta property="og:title" content="Narayani Pizza House & Cafe | A Slice of Happiness in Every Bite." />
+    <meta
+      property="og:description"
+      content="Explore pizzas, burgers, sandwiches, crispy fries, and cafe drinks at Narayani Pizza House & Cafe in Shivaji Nagar, Mangalwedha, Solapur."
+    />
+    <meta property="og:image" content="/images/hero/hero-pizza.jpg" />
+
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Narayani Pizza House & Cafe | Mangalwedha" />
+    <meta
+      name="twitter:description"
+      content="Explore pizzas, burgers, sandwiches, fries and cafe treats at Narayani Pizza House & Cafe, Mangalwedha, Solapur."
+    />
+    <meta name="twitter:image" content="/images/hero/hero-pizza.jpg" />
+
+    <!-- Google Fonts: Playfair Display & Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Structured Data (Verified business details only) -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Restaurant",
+        "name": "Narayani Pizza House & Cafe",
+        "servesCuisine": ["Pizza", "Burgers", "Sandwiches", "Cafe"],
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Old Water Tank, Shivaji Nagar",
+          "addressLocality": "Mangalwedha, Solapur",
+          "addressRegion": "Maharashtra",
+          "postalCode": "413305",
+          "addressCountry": "IN"
+        }
+      }
+    </script>
+  </head>
+  <body class="bg-[#FFFFFF] text-[#282321] antialiased selection:bg-[#B8202D] selection:text-white">
+    <div id="root"></div>
+    <noscript>
+      <div style="padding:2rem;font-family:sans-serif;text-align:center;">
+        Please enable JavaScript to view Narayani Pizza House &amp; Cafe.
+      </div>
+    </noscript>
+    <script>
+      (function () {
+        function showFatal(msg) {
+          var root = document.getElementById('root');
+          if (!root || root.childElementCount > 0) return;
+          root.innerHTML =
+            '<div style="min-height:100vh;display:flex;align-items:center;justify-content:center;background:#FCF8F2;padding:24px;font-family:Inter,system-ui,sans-serif;color:#282321">' +
+            '<div style="max-width:520px;width:100%;background:#fff;border:1px solid #E7DAC8;border-radius:20px;padding:28px;box-shadow:0 12px 32px rgba(40,35,33,.08)">' +
+            '<h1 style="margin:0 0 8px;font-size:20px;color:#B8202D">Unable to load page</h1>' +
+            '<p style="margin:0 0 12px;font-size:14px;color:#555">A browser error stopped the app from starting:</p>' +
+            '<pre style="margin:0 0 16px;padding:12px;border-radius:12px;background:#FCF8F2;border:1px solid #EAE3DA;font-size:12px;white-space:pre-wrap;color:#282321">' +
+            String(msg).replace(/[<>&]/g, function (c) { return { '<': '&lt;', '>': '&gt;', '&': '&amp;' }[c]; }) +
+            '</pre>' +
+            '<button onclick="location.reload()" style="height:40px;padding:0 20px;border:none;border-radius:999px;background:#B8202D;color:#fff;font-weight:600;cursor:pointer">Reload Page</button>' +
+            '</div></div>';
+        }
+        window.addEventListener('error', function (e) {
+          showFatal(e && (e.error && e.error.stack || e.message || 'Script error'));
+        });
+        window.addEventListener('unhandledrejection', function (e) {
+          var r = e && e.reason;
+          showFatal(r && (r.stack || r.message) || String(r || 'Unhandled promise rejection'));
+        });
+      })();
+    </script>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

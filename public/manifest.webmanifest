@@ -1,0 +1,30 @@
+{
+  "name": "Narayani Pizza House & Cafe",
+  "short_name": "Narayani",
+  "description": "Explore pizzas, burgers, sandwiches, fries and cafe beverages at Narayani Pizza House & Cafe in Mangalwedha, Solapur.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#F8F0E3",
+  "theme_color": "#B8202D",
+  "lang": "en-IN",
+  "icons": [
+    {
+      "src": "/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
